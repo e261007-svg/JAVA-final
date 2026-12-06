@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <!-- Tailwind CSS + DaisyUI CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    #hero     { background-color: #0f172a; color: #ffffff; }
+    #about    { background-color: #ffffff; color: #1e293b; }
+    #skills   { background-color: #f1f5f9; color: #1e293b; }
+    #projects { background-color: #ffffff; color: #1e293b; }
+    #contact  { background-color: #f1f5f9; color: #1e293b; }
+    footer    { background-color: #020617; color: #94a3b8; }
+
+    html[data-theme="dark"] #hero     { background-color: #090d16; color: #f8fafc; }
+    html[data-theme="dark"] #about    { background-color: #1e293b; color: #f8fafc; }
+    html[data-theme="dark"] #skills   { background-color: #0f172a; color: #f8fafc; }
+    html[data-theme="dark"] #projects { background-color: #1e293b; color: #f8fafc; }
+    html[data-theme="dark"] #contact  { background-color: #0f172a; color: #f8fafc; }
+  </style>
+</head>
+<body class="min-h-screen">
+
+
+  <div class="navbar bg-neutral text-neutral-content sticky top-0 z-50 px-4 md:px-8 shadow">
+    <div class="flex-1">
+      <a href="#hero" class="btn btn-ghost text-xl font-bold">MyPortfolio</a>
+    </div>
+    <div class="flex-none flex items-center gap-2 md:gap-4">
+      <a href="#about" class="link link-hover text-sm md:text-base">About</a>
+      <a href="#skills" class="link link-hover text-sm md:text-base">Skills</a>
+      <a href="#projects" class="link link-hover text-sm md:text-base">Projects</a>
+      <a href="#contact" class="link link-hover text-sm md:text-base">Contact</a>
+      <button class="btn btn-primary btn-sm" onclick="toggleTheme()">Theme</button>
+    </div>
+  </div>
+
+ 
+  <section id="hero" class="hero py-16 px-4">
+    <div class="hero-content flex-col lg:flex-row gap-8 items-center max-w-4xl">
+
+      <div class="avatar">
+        <div class="w-40 h-40 md:w-44 md:h-44 rounded-full ring ring-primary ring-offset-base-100 ring-offset-2 shadow-lg overflow-hidden">
+         
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjI7ezar5Pi3uC6AEg1yTsGbHjeJoTq9mZnRuDV_F6KfY6-jKV9YL_AgA&s=10"
+            alt="Profile Picture"
+            class="w-full h-full object-cover rounded-full"
+          />
+        </div>
+      </div>
+
+      <div class="text-center lg:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold">Hi, I'm Ashraful</h1>
+        <p class="py-4 text-base md:text-lg opacity-90">
+          Computer Science & Engineering Student | Web Developer
+        </p>
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about" class="py-16 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">About Me</h2>
+      <p class="text-base md:text-lg leading-relaxed">
+        I am a CSE student passionate about building clean websites and solving programming problems using C, Java, HTML, CSS, Tailwind CSS, and DaisyUI.
+      </p>
+    </div>
+  </section>
+
+
+  <section id="skills" class="py-16 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">My Skills</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card bg-base-100 text-base-content shadow-md">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Web Design</h3>
+            <p>HTML5, CSS3, Tailwind CSS, DaisyUI, Responsive Layout</p>
+          </div>
+        </div>
+        <div class="card bg-base-100 text-base-content shadow-md">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Programming</h3>
+            <p>C, Java (OOP), JavaScript</p>
+          </div>
+        </div>
+        <div class="card bg-base-100 text-base-content shadow-md">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Tools</h3>
+            <p>VS Code, Live Server, Git, GitHub, Netlify</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-16 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card bg-base-100 text-base-content shadow-md">
+          <figure class="h-48">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500"
+              alt="Portfolio Project"
+              class="w-full h-full object-cover"
+            />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title text-primary">Portfolio Website</h3>
+            <p>Responsive personal website built with HTML, Tailwind CSS, DaisyUI, and JavaScript.</p>
+          </div>
+        </div>
+
+        <div class="card bg-base-100 text-base-content shadow-md">
+          <figure class="h-48">
+            <img
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500"
+              alt="Java Project"
+              class="w-full h-full object-cover"
+            />
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title text-primary">Student Management</h3>
+            <p>Application built using Java OOP concepts and clean structured logic.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="py-16 px-4">
+    <div class="max-w-md mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-6">Contact Me</h2>
+      <form onsubmit="submitForm(event)" class="flex flex-col gap-3">
+        <input type="text" id="name" placeholder="Your Name" class="input input-bordered w-full text-base-content" required />
+        <input type="email" id="email" placeholder="Your Email" class="input input-bordered w-full text-base-content" required />
+        <textarea rows="4" id="message" placeholder="Your Message" class="textarea textarea-bordered w-full text-base-content" required></textarea>
+        <button type="submit" class="btn btn-primary mt-1">Send Message</button>
+      </form>
+      <p id="status" class="text-center mt-4 font-semibold"></p>
+    </div>
+  </section>
+
+ 
+  <footer class="footer footer-center p-6">
+    <aside>
+      <p>&copy; 2026 Ashraful. All rights reserved.</p>
+    </aside>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const current = html.getAttribute("data-theme");
+      html.setAttribute("data-theme", current === "dark" ? "light" : "dark");
+    }
+
+    function submitForm(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      document.getElementById("status").innerText = "Thank you, " + name + "! Message sent.";
+      event.target.reset();
+    }
+  </script>
+
+</body>
+</html>
